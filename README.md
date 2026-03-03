@@ -1,4 +1,3 @@
-````markdown
 # GitHub Repo Summarizer (FastAPI + Nebius Token Factory)
 
 A minimal FastAPI service that accepts a public GitHub repository URL and returns:
