@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # You set these in a local .env file (recommended) or in your shell
+      - NEBIUS_API_KEY=${NEBIUS_API_KEY}
+      - NEBIUS_MODEL=${NEBIUS_MODEL:-nvidia/Llama-3_1-Nemotron-Ultra-253B-v1}
+      # Optional, helps avoid GitHub rate limits
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
